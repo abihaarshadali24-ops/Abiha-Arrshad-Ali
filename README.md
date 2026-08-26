@@ -57,7 +57,6 @@ modern web applications, and practical software solutions.
 ### 📫 Connect With Me
 
 - GitHub: @abihaarshadali24-ops
-- LinkedIn: Your LinkedIn Profile
 
 ---
 
